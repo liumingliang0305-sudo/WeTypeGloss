@@ -1,0 +1,9 @@
+entries=101222 load=23.279791666936944 ms trusted=false pinyin=true
+今天适合去散步 Today is suitable for a walk. 83.27833333351009 ms
+我们一起去吃饭吧 Let's have dinner together. 91.64516666669442 ms
+nengli ability first pass 9.211333333496441 ms
+nihao hello first pass 6.020166666530713 ms
+nenglibuzu lack of ability first pass 1.1519583331391914 ms
+parse n=300 p50=0.02492 p95=0.05442 max=0.15342 ms
+six dictionary lookups n=300 p50=0.00283 p95=0.00550 max=0.02025 ms
+sample text to panel submission n=300 p50=1.35317 p95=2.38496 max=4.14542 ms

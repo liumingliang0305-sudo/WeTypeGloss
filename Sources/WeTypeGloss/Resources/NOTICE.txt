@@ -1,0 +1,9 @@
+WeTypeGloss – Words.tsv
+Derived from CC-CEDICT by the CC-CEDICT contributors, published by MDBG.
+Source export 2026-12-27T03:30:34Z
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+Referenced work: CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski.
+Changes: selected simplified forms and brief English glosses, removed
+annotations and duplicates, converted to TSV. No endorsement implied.
+The adapted dictionary remains under Creative Commons Attribution-ShareAlike
+4.0 International. https://creativecommons.org/licenses/by-sa/4.0/

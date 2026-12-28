@@ -1,0 +1,10 @@
+Test windows [(0.0, 482.0, 500.0, 500.0), (2132.0, 225.0, 680.0, 272.0), (0.0, 982.0, 0.0, 0.0)]
+row 1 missing a visible transition
+row 2 missing a visible transition
+row 3 missing a visible transition
+已进入拼音组合 3/3 次。有效首选词样本
+nengli 0/1 · nihao 0/1 · nenglibuzu 0/1
+没有有效计时。请检查辅助功能权限、暂停状态和微信首选词。
+
+rows: 3 paired transitions: 0
+Incomplete run. No screen P95.

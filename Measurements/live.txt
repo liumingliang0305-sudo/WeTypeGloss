@@ -1,0 +1,40 @@
+Test windows [(0.0, 982.0, 0.0, 0.0), (0.0, 482.0, 500.0, 500.0), (416.0, 189.0, 680.0, 272.0)]
+row 1 delta -16.67 ms
+row 2 delta 41.67 ms
+row 3 delta 58.33 ms
+row 4 delta 33.33 ms
+row 5 delta 8.33 ms
+row 6 delta 25.00 ms
+row 7 delta 25.00 ms
+row 8 delta 16.67 ms
+row 9 delta 33.33 ms
+row 10 delta 41.67 ms
+row 11 delta 25.00 ms
+row 12 delta 37.50 ms
+row 13 delta 16.67 ms
+row 14 delta 25.00 ms
+row 15 delta 16.67 ms
+row 16 delta 33.33 ms
+row 17 delta 25.00 ms
+row 18 delta 41.67 ms
+row 19 delta 16.67 ms
+row 20 delta 25.00 ms
+row 21 delta 33.33 ms
+row 22 delta 33.33 ms
+row 23 delta 29.17 ms
+row 24 delta 33.33 ms
+row 25 delta 41.67 ms
+row 26 delta 25.00 ms
+row 27 delta 33.33 ms
+row 28 delta 8.33 ms
+row 29 delta 50.00 ms
+row 30 delta 33.33 ms
+已进入拼音组合 30/30 次。有效首选词样本
+nengli 0/10 · nihao 10/10 · nenglibuzu 0/10
+P95 末键到读到首选词 42.52 ms
+读到首选词到浮窗提交 5.84 ms
+末键到浮窗提交 46.38 ms
+仅统计末键后发生变化并命中的首选词，不含屏幕刷新。
+
+rows: 30 paired transitions: 30
+Incomplete run. No screen P95.
