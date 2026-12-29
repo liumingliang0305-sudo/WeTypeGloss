@@ -6,17 +6,17 @@
   <sub>v0.1.0 · 30 次真实试打，按屏幕画面变化估算 · <a href="Measurements/README.md">查看测量方法与原始数据</a></sub>
 </p>
 <p align="center">
-  <a href="https://github.com/liumingliang0305-sudo/WeTypeGloss/releases/download/v0.1.0/WeTypeGloss-0.1.0-macOS-arm64.zip"><strong>下载 v0.1.0 · Apple Silicon</strong></a>
+  <a href="https://github.com/liumingliang0305-sudo/WeTypeGloss/releases/download/v0.2.0/WeTypeGloss-0.2.0-macOS-arm64.zip"><strong>下载 v0.2.0 · Apple Silicon</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/liumingliang0305-sudo/WeTypeGloss/releases/latest">版本说明与校验值</a>
   &nbsp; · &nbsp; <a href="#常见问题">常见问题</a>
 </p>
 
 <p align="center">
   <img src="docs/images/wetype.png" width="510" alt="输入 nengli，微信拼音首选词是能力"><br>
-  <img src="docs/images/gloss.png" width="506" alt="WeTypeGloss 在下方用相同编号显示英文，第一项为 ability">
+  <img src="docs/images/gloss.png" width="278" alt="WeTypeGloss 在下方用相同编号显示英文，第一项为 ability">
 </p>
 
-<p align="center">输入 <code>nengli</code> 时的实测画面。按原来的方式选词，英文提示随候选一起收起。</p>
+<p align="center">用微信实测的 <code>nengli</code> 候选回放新版浮窗。只返回拼音的项会跳过，其他编号保持不变。</p>
 
 WeTypeGloss 是一款 macOS 菜单栏工具，只适配微信拼音的单行候选。灵感来自 [jsogn 的 Glint](https://github.com/jsogn/Glint)，感谢原作者。WeTypeGloss 可以独立运行，无需安装 Glint。
 
@@ -26,19 +26,30 @@ WeTypeGloss 是一款 macOS 菜单栏工具，只适配微信拼音的单行候�
 
 | 测量范围 | 中位耗时 | P95 |
 | --- | ---: | ---: |
-| 中文候选出现 → 英文显示（30 次试打，屏幕估算） | 约 31 毫秒 | 约 50 毫秒 |
-| 拿到样例文本 → 提交浮窗（300 次回放） | 1.35 毫秒 | 2.38 毫秒 |
+| v0.1.0 中文候选出现 → 英文显示（30 次试打，屏幕估算） | 约 31 毫秒 | 约 50 毫秒 |
+| v0.2.0 拿到样例文本 → 提交浮窗（两轮各 300 次回放） | 1.02–1.63 毫秒 | 2.49–2.57 毫秒 |
 
 P95 表示约 95% 的样本耗时不超过该值。回放不含发现候选和屏幕刷新。屏幕估算存在采样误差，首版尚未达到 P95 16 毫秒的目标。
 
 想在自己的 Mac 上试试？点击「译 → 测试微信候选延迟…」可自动试打 30 次，查看应用内部耗时。
 
+## v0.2.0 · 更贴近办公和聊天的英文
+
+「登录」显示 **log in**，「部署」显示 **deploy**，「库存」显示 **inventory**。对话里常用的「收到」和「辛苦了」也可以直接查到。
+
+<p align="center">
+  <img src="docs/images/software.png" width="559" alt="六个软件与办公词的英文示例"><br>
+  <sub>浮窗回放示例　1 登录　2 部署　3 项目　4 权限　5 性能　6 库存</sub>
+</p>
+
+合并后的词典共 **150,678 条**，其中 685 条由人工精选。多词典选词和英文词频排序都在打包前完成，打字时只查一份本地词表。[查看新旧版回放对比](Measurements/README.md) · [查看选词规则](docs/dictionary.md)
+
 ## 第一次使用
 
-**适用环境**　Apple Silicon Mac（M 系列芯片），macOS 26 或更高版本。已在 macOS 26.3.2、微信输入法 3.0.2 上实测。首版仅提供 arm64 安装包。
+**适用环境**　Apple Silicon Mac（M 系列芯片），macOS 26 或更高版本。已在 macOS 26.3.2、微信输入法 3.0.2 上实测。当前仅提供 arm64 安装包。
 
 > [!IMPORTANT]
-> v0.1.0 使用本机临时签名，未经 Apple 公证。请核对下载来源。若 macOS 提示无法验证开发者，请先阅读 [Apple 关于打开未知开发者 App 的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。也可以[从源码构建](#从源码构建)。
+> v0.2.0 使用本机临时签名，未经 Apple 公证。请核对下载来源。若 macOS 提示无法验证开发者，请先阅读 [Apple 关于打开未知开发者 App 的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。也可以[从源码构建](#从源码构建)。
 
 1. **安装**　下载上方 ZIP，解压后把 `WeTypeGloss.app` 移到「应用程序」再打开。它在屏幕顶部的菜单栏显示 **译!**，没有主窗口。
 2. **授权**　点 **译! → 开启辅助功能权限…**，在「系统设置 → 隐私与安全性 → 辅助功能」打开 **WeTypeGloss**。找不到它时，点列表下方的 **＋**，选择刚安装的应用。
@@ -53,7 +64,7 @@ P95 表示约 95% 的样本耗时不超过该值。回放不含发现候选和�
 ## 输入时会发生什么
 
 - **跟着候选走**　最多显示前六项的英文，编号与微信一致。浮窗不接收点击，也不抢输入焦点。屏幕下方空间不足时会移到候选栏上方。
-- **离线查词**　内置约 10 万个词条。如果只想用词典，可以在「译」菜单关闭「用本机翻译补充生词」。
+- **离线查词**　内置约 15 万个词条。如果只想用词典，可以在「译」菜单关闭「用本机翻译补充生词」。
 - **只在本机处理**　辅助功能用于读取微信输入法的候选和位置。按键事件只用来唤醒读取，应用不检查按键内容、不读取编辑器正文，也不保存输入历史。日常使用无需录屏权限。
 
 ## 常见问题
@@ -68,7 +79,7 @@ P95 表示约 95% 的样本耗时不超过该值。回放不含发现候选和�
 
 **为什么有些编号没有英文，或者显示的是拼音？**
 
-表情和没有译文的候选会跳过，后面的编号保持不变。词典可离线使用，生词补充需要安装 Apple 中英翻译包。人名、生僻词和多义词可能只返回音译或不符合上下文的释义。
+表情和没有译文的候选会跳过，后面的编号保持不变。新版会过滤 Apple 本机翻译原样返回的拼音，例如「能利 → Nengli」。词典中的地名会保留。生词补充需要安装 Apple 中英翻译包。每个词只显示一个释义，多义词、姓名和不同的拼音写法仍可能判断不准。
 
 ## 从源码构建
 
@@ -87,4 +98,4 @@ open -R dist/WeTypeGloss.app
 ## 致谢与数据许可
 
 - **[Glint](https://github.com/jsogn/Glint)** 提供了在输入法候选旁显示译文的灵感。项目参考了它的[微信适配思路](https://github.com/jsogn/Glint/blob/cf6489b85af675287f92ab0e7c6ddcd123088259/Packages/GlintMac/Sources/GlintMac/Accessibility/WeTypeCandidateReader.swift)，用 Swift 和 AppKit 独立实现候选读取和浮窗。
-- **[CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)** 由社区维护、MDBG 发布。筛选和整理后的词表按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。查看[署名](Sources/WeTypeGloss/Resources/NOTICE.txt)和[词表生成方法](docs/dictionary.md)。
+- **[CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)** 和 **[英文 Wiktionary](https://kaikki.org/dictionary/Chinese/index.html)** 提供中英释义，**[ECDICT](https://github.com/skywind3000/ECDICT)** 提供选词用的英文词频。合并词表按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。[署名与来源](Sources/WeTypeGloss/Resources/NOTICE.txt) · [ECDICT 许可](Sources/WeTypeGloss/Resources/LICENSE-ECDICT.txt) · [词表生成方法](docs/dictionary.md)

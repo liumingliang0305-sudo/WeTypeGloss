@@ -95,3 +95,30 @@ import AppKit
     let row = CandidateRow("1 你好 👋 3 泥嚎 4 你号 5 拟好 6 倪浩 7 你哈哦")
     #expect(row?.words == ["你好", "👋", "泥嚎", "你号", "拟好", "倪浩"])
 }
+
+@Test func prefersEverydayAndSoftwareSenses() throws {
+    let dictionary = try Glossary()
+    let expected = [
+        "项目": "project", "登录": "log in", "部署": "deploy", "权限": "permissions",
+        "性能": "performance", "库存": "inventory", "消息": "message", "任务": "task",
+        "收到": "got it", "没事": "it's okay", "在吗": "are you there?",
+        "辛苦了": "thanks for your hard work", "等一下": "wait a moment",
+        "软件工程师": "software engineer", "多线程": "multithreading",
+        "编程语言": "programming language", "中药": "Chinese medicine",
+        "北京": "Beijing", "拼音": "pinyin"
+    ]
+    for (word, gloss) in expected {
+        #expect(dictionary[word] == gloss, "Unexpected translation for \(word)")
+    }
+}
+
+@Test func ignoresModelPinyinEchoesOnly() {
+    for (word, text) in [("能利", "Nengli"), ("能里", "Néng Lǐ."), ("倪浩", "Ni-Hao"),
+                         ("你号", "NI HAO"), ("能立", "能立"), ("能来", "…")] {
+        #expect(!LocalTranslation.isUseful(text, for: word))
+    }
+    for (word, text) in [("能离", "Can leave"), ("能来", "Can come"),
+                         ("你号", "Your account"), ("你好啊", "Hello!"), ("测试版2", "Beta 2")] {
+        #expect(LocalTranslation.isUseful(text, for: word))
+    }
+}

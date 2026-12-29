@@ -1,0 +1,32 @@
+v0.1.0
+entries=101222 load=24.89508333383128 ms trusted=false pinyin=true
+nengli ability first pass 8.692125004017726 ms
+nihao hello first pass 8.191666667698883 ms
+nenglibuzu lack of ability first pass 1.1673333356156945 ms
+parse n=300 p50=0.02688 p95=0.05113 max=0.06754 ms
+six dictionary lookups n=300 p50=0.00396 p95=0.00646 max=0.02187 ms
+sample text to panel submission n=300 p50=1.52237 p95=2.56192 max=3.25108 ms
+v0.2.0
+entries=150678 load=32.173333325772546 ms trusted=false pinyin=true
+nengli ability first pass 2.2685416624881327 ms
+nihao hello first pass 1.4531666674884036 ms
+nenglibuzu lack of ability first pass 1.0625416616676375 ms
+parse n=300 p50=0.03050 p95=0.05333 max=0.17821 ms
+six dictionary lookups n=300 p50=0.00413 p95=0.00658 max=0.02625 ms
+sample text to panel submission n=300 p50=1.63063 p95=2.57196 max=3.68575 ms
+v0.2.0
+entries=150678 load=33.402750006644055 ms trusted=false pinyin=true
+nengli ability first pass 2.275041668326594 ms
+nihao hello first pass 0.7312499947147444 ms
+nenglibuzu lack of ability first pass 2.396958341705613 ms
+parse n=300 p50=0.02183 p95=0.04529 max=0.06167 ms
+six dictionary lookups n=300 p50=0.00233 p95=0.00608 max=0.01558 ms
+sample text to panel submission n=300 p50=1.02479 p95=2.49488 max=7.40017 ms
+v0.1.0
+entries=101222 load=24.45904165506363 ms trusted=false pinyin=true
+nengli ability first pass 6.681583327008411 ms
+nihao hello first pass 4.263791663106531 ms
+nenglibuzu lack of ability first pass 1.3077916664769873 ms
+parse n=300 p50=0.02458 p95=0.05487 max=0.39221 ms
+six dictionary lookups n=300 p50=0.00283 p95=0.00600 max=0.01221 ms
+sample text to panel submission n=300 p50=1.31379 p95=2.57246 max=3.71542 ms

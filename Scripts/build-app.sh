@@ -16,11 +16,11 @@ cat > "$app/Contents/Info.plist" <<'PLIST'
 <key>CFBundleName</key><string>WeTypeGloss</string>
 <key>CFBundleExecutable</key><string>WeTypeGloss</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>0.1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>CFBundleVersion</key><string>2</string>
 <key>LSMinimumSystemVersion</key><string>26.0</string>
 <key>LSUIElement</key><true/>
-<key>NSHumanReadableCopyright</key><string>Dictionary derived from CC-CEDICT (CC BY-SA 4.0). See Resources/NOTICE.txt.</string>
+<key>NSHumanReadableCopyright</key><string>Glosses derived from CC-CEDICT and Wiktionary (CC BY-SA 4.0), ranked with ECDICT. See Resources/NOTICE.txt.</string>
 </dict>
 </plist>
 PLIST

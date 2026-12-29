@@ -1,9 +1,22 @@
 WeTypeGloss – Words.tsv
-Derived from CC-CEDICT by the CC-CEDICT contributors, published by MDBG.
-Source export 2026-12-27T03:30:34Z
+The adapted word list is available under Creative Commons Attribution-
+ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
+Selected simplified forms, split and shortened definitions, removed annotations
+and duplicates, ranked senses and added curated everyday and software terms.
+No endorsement by the sources is implied.
+
+CC-CEDICT contributors, published by MDBG, export 2026-12-27T03:30:34Z.
 https://www.mdbg.net/chinese/dictionary?page=cc-cedict
 Referenced work: CEDICT, Copyright (C) 1997, 1998 Paul Andrew Denisowski.
-Changes: selected simplified forms and brief English glosses, removed
-annotations and duplicates, converted to TSV. No endorsement implied.
-The adapted dictionary remains under Creative Commons Attribution-ShareAlike
-4.0 International. https://creativecommons.org/licenses/by-sa/4.0/
+
+English Wiktionary contributors, Chinese entries, dump 2026-10-01.
+https://en.wiktionary.org/wiki/Wiktionary:Copyrights
+For any Chinese headword, open https://en.wiktionary.org/wiki/HEADWORD#Chinese
+(replace HEADWORD with the word, following the traditional form if linked).
+The page history lists the individual contributors.
+Extracted 2026-10-30 by Wiktextract (Tatu Ylonen and contributors) via
+https://kaikki.org/dictionary/Chinese/index.html
+
+English frequency ranking: ECDICT, Copyright (c) 2025 Linwei.
+https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a
+MIT license, see LICENSE-ECDICT.txt. No ECDICT definitions are included.
